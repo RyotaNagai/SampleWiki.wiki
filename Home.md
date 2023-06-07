@@ -1,2 +1,2 @@
-Welcome to the SampleWiki wiki!
-https://github.com/RyotaNagai/SampleWiki.wiki/images/SampleWikiImage.jpg
+Welcome to the SampleWiki wiki!  
+![Image](https://github.com/RyotaNagai/SampleWiki.wiki/images/SampleWikiImage.jpg)
